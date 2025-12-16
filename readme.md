@@ -137,7 +137,7 @@ Conditional formatting highlights departments at engagement risk.
 
 ### **Page 4: Attrition & Retention Analysis**
 
-![Attrition & Retention Analysis](images\0114.png)
+![Attrition & Retention Analysis](images/0114.png)
 
 **Purpose:** Identify key attrition drivers
 
